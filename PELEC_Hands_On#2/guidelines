@@ -1,0 +1,38 @@
+For this quiz, you will be creating a simple event registration system where users can register for an event through a secure Django form. The form must validate user input before saving it to the database.
+
+Requirements:
+Part 1. Create a Django App
+Create an app named: "events"
+
+Part 2. Create Model
+Create a model named EventRegistration with the following fields:
+full_name
+email
+age
+password
+
+Part 3. Create ModelForm
+Create a ModelForm for the model.
+
+Part 4. Apply Custom Validation Rules
+The form must validate the following:
+Full name must be at least 5 characters
+Email must end with @gmail.com
+Age must be 18 and above
+Password must be at least 8 characters
+
+Part 5. Create View
+Create a view that:
+Displays the form
+Saves valid data
+Shows validation errors if invalid
+
+Part 6. Create Template
+Create a template with:
+Django form
+Submit button
+CSRF token protection
+
+WHAT TO PASS
+GitHub Link of the code (in the comment)
+Link of Deployed form (PythonAnywhere)
